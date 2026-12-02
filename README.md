@@ -62,6 +62,8 @@ This list was curated by [**SubmitAITools.org**](https://submitaitools.org/) –
 - [Eduaide.Ai](https://www.eduaide.ai/): AI-powered workspace simplifying lesson planning and resource creation.
 - [Quizizz AI](https://quizizz.com/quizizz-ai): Generate quizzes and lessons quickly with AI assistance.
 
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor): Structured LLM drawing instructions and a player for animated whiteboard explanations; recorded lessons are free to replay, while new lessons require API keys.
 ## 🗂️ [AI Knowledge Management](https://submitaitools.org/category/best-ai-knowledge-management-tools)
 - [Bloomfire](https://bloomfire.com/): AI-based knowledge management platform for organizations.
 - [Guru](https://www.getguru.com/reference/knowledge-management-tools): Centralize collective knowledge with AI-powered tools.
