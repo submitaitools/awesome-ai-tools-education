@@ -65,6 +65,7 @@ This list was curated by [**SubmitAITools.org**](https://submitaitools.org/) –
 ## 🗂️ [AI Knowledge Management](https://submitaitools.org/category/best-ai-knowledge-management-tools)
 - [Bloomfire](https://bloomfire.com/): AI-based knowledge management platform for organizations.
 - [Guru](https://www.getguru.com/reference/knowledge-management-tools): Centralize collective knowledge with AI-powered tools.
+- [ReMynd](https://remyndai.com): macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Shelf.io](https://shelf.io/blog/ai-based-knowledge-management-system/): Guide on AI-based knowledge management systems.
 - [ClearPeople](https://www.clearpeople.com/blog/the-top-ai-knowledge-management-tools-for-boosting-productivity): Overview of top AI knowledge management tools.
 - [Salesforce](https://www.salesforce.com/service/ai/what-is-knowledge-management-ai/): Application of AI in retrieving and sharing company knowledge.
