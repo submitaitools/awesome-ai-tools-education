@@ -62,6 +62,8 @@ This list was curated by [**SubmitAITools.org**](https://submitaitools.org/) –
 - [Eduaide.Ai](https://www.eduaide.ai/): AI-powered workspace simplifying lesson planning and resource creation.
 - [Quizizz AI](https://quizizz.com/quizizz-ai): Generate quizzes and lessons quickly with AI assistance.
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent): Tutor skill and self-hosted chapter-path app with source quotes, permission-gated actions and quizzes; own-material generation requires API keys.
 ## 🗂️ [AI Knowledge Management](https://submitaitools.org/category/best-ai-knowledge-management-tools)
 - [Bloomfire](https://bloomfire.com/): AI-based knowledge management platform for organizations.
 - [Guru](https://www.getguru.com/reference/knowledge-management-tools): Centralize collective knowledge with AI-powered tools.
